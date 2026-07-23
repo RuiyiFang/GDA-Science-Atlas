@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If this curated resource supports your research, please cite the repository and the original papers used."
+title: "GDA Science Atlas"
+type: dataset
+authors:
+  - name: "GDA Science Atlas contributors"
+version: 0.1.0
+date-released: 2026-07-23
+license: MIT

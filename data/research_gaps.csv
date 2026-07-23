@@ -1,0 +1,13 @@
+priority,gap,why_it_matters,recommended_direction,application_examples
+P0,"Natural shift benchmarks","Synthetic perturbations may not represent real acquisition processes","Construct shifts from labs, cohorts, species, geography, time, and simulation-to-real pipelines","pathology; molecules; climate; materials"
+P0,"Scientific graph-level GDA","Most benchmark work emphasizes node classification","Develop graph-level classification and regression benchmarks with unlabeled target domains","molecular properties; patient outcomes; materials"
+P0,"Calibration and uncertainty","High average accuracy is insufficient for scientific decisions","Evaluate predictive calibration, selective risk, intervals, and OOD uncertainty","drug discovery; clinical prediction; extreme weather"
+P1,"Conditional structural shift","Edges may change differently by class or latent state","Estimate and align label-conditional connectivity without reliable target labels","PPI; brain networks; disease graphs"
+P1,"Homophily-heterophily robustness","Scientific graphs may contain mixed interaction semantics","Use local or relation-specific filters rather than a single global smoothing assumption","biology; materials; social-behavioral science"
+P1,"Open-set targets","Target domains may contain unseen classes or mechanisms","Combine adaptation with unknown-class discovery and calibrated rejection","novel scaffolds; new diseases; unseen faults"
+P1,"Source-free adaptation","Privacy, licensing, and storage can prevent source-data access","Recover source knowledge from models without leaking sensitive data","hospitals; mobility; power grids"
+P1,"Continual adaptation","Scientific distributions evolve over time","Control forgetting while adapting to a sequence of target graphs","climate; traffic; longitudinal medicine"
+P2,"Causal shift diagnosis","Alignment can remove scientifically meaningful signals","Separate nuisance shifts from mechanism changes and test causal assumptions","assay bias; scanner effects; population shifts"
+P2,"Multi-view and multi-scale graphs","Scientific systems contain several relation types and scales","Dynamically select views and neighborhood orders while preserving domain constraints","multi-omics; transport; climate"
+P2,"Regression-aware GDA","Many scientific tasks predict continuous properties","Develop target-risk bounds and alignment criteria for heteroscedastic imbalanced regression","solubility; binding affinity; material properties"
+P2,"Reproducible status tracking","Preprints and accepted papers are often mixed","Record official status and verification dates in a machine-readable catalog","all domains"
